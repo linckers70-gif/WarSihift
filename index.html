@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WARZONE 9X - DOWNLOAD DO JOGO</title>
+    <!-- Tailwind CSS para utilitários modernos combinados com estilos customizados -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Ícones Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Fonte Pixelada Retrô -->
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+    <style>
+        /* Estilos Globais Retrô anos 90 & CRT */
+        body {
+            font-family: 'VT323', monospace;
+            background-color: #0d0202;
+            color: #d1d5db;
+            image-rendering: pixelated;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+        }
+
+        .pixel-font {
+            font-family: 'Press Start 2P', monospace;
+        }
+
+        /* Efeito Scanlines CRT */
+        body::after {
+            content: " ";
+            display: block;
+            position: fixed;
+            top: 0; left: 0; bottom: 0; right: 0;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.03), rgba(0, 255, 0, 0.01), rgba(0, 0, 255, 0.03));
+            z-index: 99999;
+            background-size: 100% 3px, 3px 100%;
+            pointer-events: none;
+        }
+
+        /* Janela Clássica Windows 95 / DOS */
+        .win95-window {
+            background: #808080;
+            border-top: 3px solid #dfdfdf;
+            border-left: 3px solid #dfdfdf;
+            border-right: 3px solid #404040;
+            border-bottom: 3px solid #404040;
+            box-shadow: 4px 4px 0px rgba(0,0,0,0.8);
+        }
+
+        .win95-titlebar {
+            background: linear-gradient(90deg, #000080, #1084d0);
+            color: white;
+            font-family: 'Press Start 2P', monospace;
+            font-size: 10px;
+            padding: 4px 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .win95-button {
+            background: #c0c0c0;
+            border-top: 2px solid #ffffff;
+            border-left: 2px solid #ffffff;
+            border-right: 2px solid #404040;
+            border-bottom: 2px solid #404040;
+            color: #000;
+            font-family: 'Press Start 2P', monospace;
+            font-size: 11px;
+            padding: 8px 16px;
+            cursor: pointer;
+            text-transform: uppercase;
+            box-shadow: 2px 2px 0px #000;
+            transition: all 0.1s ease;
+            text-decoration: none;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .win95-button:active {
+            border-top: 2px solid #404040;
+            border-left: 2px solid #404040;
+            border-right: 2px solid #ffffff;
+            border-bottom: 2px solid #ffffff;
+            transform: translate(2px, 2px);
+            box-shadow: none;
+        }
+
+        .win95-inset {
+            background: #000000;
+            border-top: 2px solid #404040;
+            border-left: 2px solid #404040;
+            border-right: 2px solid #dfdfdf;
+            border-bottom: 2px solid #dfdfdf;
+            padding: 10px;
+        }
+
+        /* Piscar de texto clássico */
+        @keyframes blink {
+            0% { opacity: 1; }
+            50% { opacity: 0; }
+            100% { opacity: 1; }
+        }
+        .blink-text {
+            animation: blink 1s infinite;
+        }
+
+        /* Fundo com gradiente sombrio vermelho/preto */
+        .bg-warzone {
+            background: radial-gradient(circle at center, #2b0505 0%, #0d0202 70%, #000000 100%);
+        }
+    </style>
+</head>
+<body class="bg-warzone min-h-screen flex flex-col justify-between p-2 md:p-6">
+
+    <!-- Topo / Cabeçalho estilo Geocities/DOS -->
+    <header class="w-full max-w-4xl mx-auto mb-4">
+        <div class="win95-window">
+            <div class="win95-titlebar">
+                <span class="flex items-center gap-2">
+                    <i data-lucide="terminal" class="w-4 h-4"></i> WARZONE_96.EXE - [SISTEMA ATIVO]
+                </span>
+                <div class="flex gap-1">
+                    <span class="bg-[#c0c0c0] text-black px-1 font-bold text-xs border border-white">_</span>
+                    <span class="bg-[#c0c0c0] text-black px-1 font-bold text-xs border border-white">□</span>
+                    <span class="bg-[#c0c0c0] text-black px-1 font-bold text-xs border border-white">X</span>
+                </div>
+            </div>
+            <div class="p-3 bg-[#c0c0c0] text-black flex flex-wrap justify-between items-center text-sm border-b-2 border-[#404040]">
+                <div class="flex items-center gap-4 pixel-font text-xs">
+                    <span class="text-red-900 font-bold flex items-center gap-1"><i data-lucide="skull" class="w-4 h-4"></i> [POST-APOC]</span>
+                </div>
+                <nav class="flex gap-4 font-mono font-bold text-base">
+                    <a href="#download" class="hover:underline flex items-center gap-1 text-blue-900"><i data-lucide="download" class="w-4 h-4"></i> Download</a>
+                    <a href="#sobre" class="hover:underline flex items-center gap-1 text-blue-900"><i data-lucide="info" class="w-4 h-4"></i> Sobre</a>
+                    <a href="#specs" class="hover:underline flex items-center gap-1 text-blue-900"><i data-lucide="cpu" class="w-4 h-4"></i> Requisitos</a>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="w-full max-w-4xl mx-auto flex-grow flex flex-col gap-6">
+        
+        <!-- Alerta Marquee Retrô -->
+        <div class="win95-window p-1 bg-black text-red-500 font-mono text-lg border-2 border-red-900">
+            <marquee scrollamount="5" scrolldelay="60">
+                *** ATENÇÃO SOBREVIVENTE: A GUERRA MUNDIAL DESTROUI O MUNDO. BAIXE A VERSÃO ALPHA 0.488 AGORA MESMO E SOBREVIVA AOS ESCOMBROS! ***
+            </marquee>
+        </div>
+
+        <!-- Seção Central de Destaque / Ícone do Jogo -->
+        <div class="win95-window">
+            <div class="win95-titlebar">
+                <span>WAR_W_ICON.PNG - Visualizador de Escombros</span>
+                <span class="pixel-font text-[8px]">488p vga</span>
+            </div>
+            <div class="p-4 md:p-8 bg-[#808080] flex flex-col md:flex-row items-center gap-8">
+                
+                <!-- Ícone / Imagem Principal do Jogo (Recriação fiel pixelada baseada na imagem enviada) -->
+                <div class="win95-inset p-2 flex flex-col items-center bg-black relative group shadow-inner">
+                    <div class="relative w-64 h-64 md:w-72 md:h-72 border-2 border-red-900 overflow-hidden flex items-center justify-center bg-[#1a0000]">
+                        <!-- Fundo pós-apocalíptico pixelado em CSS / Canvas simulado -->
+                        <div class="absolute inset-0 bg-gradient-to-t from-[#3a0000] via-[#590d0d] to-[#120000]"></div>
+                        <!-- Canhão Estruturado em SVG -->
+                        <svg class="absolute inset-0 w-full h-full opacity-90" viewBox="0 0 100 100">
+                            <!-- Destruição ao fundo -->
+                            <path d="M10,80 L20,60 L30,65 L45,40 L60,55 L80,30 L90,80 Z" fill="#200000" />
+                            <!-- Canhão Apontado -->
+                            <rect x="25" y="25" width="55" height="20" rx="2" fill="#52525b" transform="rotate(-25 25 25)" stroke="#18181b" stroke-width="2"/>
+                            <ellipse cx="27" cy="35" rx="5" ry="8" fill="#09090b" transform="rotate(-25 27 35)"/>
+                            <!-- Escombros Caídos -->
+                            <circle cx="75" cy="70" r="12" fill="#3f3f46" stroke="#18181b" stroke-width="2"/>
+                            <circle cx="15" cy="55" r="9" fill="#3f3f46" stroke="#18181b" stroke-width="2"/>
+                        </svg>
+                        <!-- Letra W Destruída Gigante Central -->
+                        <div class="relative z-10 font-black text-7xl md:text-8xl text-stone-300 tracking-tighter drop-shadow-[0_5px_5px_rgba(255,0,0,0.8)]" style="font-family: 'Press Start 2P'; text-shadow: 4px 4px #000, -2px -2px #500;">
+                            W
+                        </div>
+                        <!-- Sangue e Detalhes Pixelados -->
+                        <div class="absolute bottom-2 left-0 right-0 h-8 bg-gradient-to-t from-red-950 to-transparent opacity-80"></div>
+                    </div>
+                    <span class="text-xs text-red-400 font-mono mt-2 blink-text">[ ICONE_OFICIAL_488P.DAT ]</span>
+                </div>
+
+                <!-- Detalhes e Botão de Download -->
+                <div class="flex-1 flex flex-col justify-between h-full space-y-4">
+                    <div>
+                        <h1 class="pixel-font text-red-500 text-lg md:text-xl mb-2 drop-shadow">WARZONE: THE RUINS</h1>
+                        <p class="font-mono text-lg text-gray-200 leading-tight mb-4">
+                            Entre no campo de batalha destruído. Sobreviva entre escombros de ferro, canhões enferrujados e ruínas sangrentas neste clássico absoluto dos computadores antigos de 16/32-bits.
+                        </p>
+                        <div class="grid grid-cols-2 gap-2 text-xs font-mono bg-black p-2 win95-inset text-gray-300">
+                            <div><span class="text-red-400">Gênero:</span> Ação / Tiro Retrô</div>
+                            <div><span class="text-red-400">Plataforma:</span> DOS / Win 95+</div>
+                            <div><span class="text-red-400">Resolução:</span> 488p Pixel</div>
+                            <div><span class="text-red-400">Tamanho:</span> 1.44 MB (Floppy)</div>
+                        </div>
+                    </div>
+
+                    <!-- Botão de Download Clássico Anos 90 -->
+                    <div id="download" class="pt-2">
+                        <a href="#download" onclick="triggerDownload()" class="win95-button w-full block text-center py-3 bg-[#c0c0c0] hover:bg-[#d0d0d0] text-black font-bold text-sm">
+                            <i data-lucide="hard-drive" class="inline w-5 h-5 mr-2"></i> BAIXAR WARZONE.EXE (1.44MB)
+                        </a>
+                        <p id="download-status" class="text-xs text-center font-mono text-yellow-400 mt-2 h-4"></p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Seção de Especificações / Requisitos e Recursos com Ícones Lucide -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="specs">
+            
+            <!-- Requisitos do Sistema -->
+            <div class="win95-window">
+                <div class="win95-titlebar">
+                    <span class="flex items-center gap-1"><i data-lucide="cpu" class="w-3.5 h-3.5"></i> REQUISITOS DE SISTEMA</span>
+                </div>
+                <div class="p-4 bg-[#c0c0c0] text-black text-sm font-mono space-y-2">
+                    <div class="flex items-start gap-2">
+                        <i data-lucide="check-square" class="w-4 h-4 mt-0.5 text-red-900"></i>
+                        <span><strong>SO:</strong> MS-DOS 6.22 / Windows 95 / 98</span>
+                    </div>
+                    <div class="flex items-start gap-2">
+                        <i data-lucide="check-square" class="w-4 h-4 mt-0.5 text-red-900"></i>
+                        <span><strong>CPU:</strong> Intel Pentium 133 MHz ou superior</span>
+                    </div>
+                    <div class="flex items-start gap-2">
+                        <i data-lucide="check-square" class="w-4 h-4 mt-0.5 text-red-900"></i>
+                        <span><strong>RAM:</strong> 32 MB de Memória RAM</span>
+                    </div>
+                    <div class="flex items-start gap-2">
+                        <i data-lucide="check-square" class="w-4 h-4 mt-0.5 text-red-900"></i>
+                        <span><strong>Vídeo:</strong> Placa SVGA 256 cores (Modo 488p)</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recursos do Jogo -->
+            <div class="win95-window" id="sobre">
+                <div class="win95-titlebar">
+                    <span class="flex items-center gap-1"><i data-lucide="gamepad-2" class="w-3.5 h-3.5"></i> RECURSOS DO JOGO</span>
+                </div>
+                <div class="p-4 bg-[#c0c0c0] text-black text-sm font-mono space-y-2">
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="zap" class="w-4 h-4 text-red-900"></i>
+                        <span>Gráficos pixelados autênticos dos anos 90</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="volume-2" class="w-4 h-4 text-red-900"></i>
+                        <span>Trilha sonora MIDI sombria e imersiva</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="shield-alert" class="w-4 h-4 text-red-900"></i>
+                        <span>Combates frenéticos entre escombros</span>
+                    </div>
+                    <div class="flex items-center gap-2">
+                        <i data-lucide="award" class="w-4 h-4 text-red-900"></i>
+                        <span>Placar de recordes High-Score integrado</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- Rodapé Estilo Geocities com Contador de Visitas -->
+    <footer class="w-full max-w-4xl mx-auto mt-6">
+        <div class="win95-window text-center p-3 bg-[#c0c0c0] text-black font-mono text-sm border-t-2 border-white">
+            <div class="flex flex-col md:flex-row justify-center items-center gap-4">
+                <div class="flex items-center gap-1">
+                    <i data-lucide="globe" class="w-4 h-4 text-blue-900"></i>
+                    <span>Hospedado no Geocities / Rede Sombria 1998</span>
+                </div>
+                <!-- Contador de Visitas Clássico -->
+                <div class="bg-black text-red-500 px-3 py-1 border-2 border-gray-600 font-mono tracking-widest text-base shadow-inner">
+                    VISITANTE NÚMERO: <span class="pixel-font text-xs text-red-400">000488</span>
+                </div>
+            </div>
+            <div class="mt-2 text-xs text-gray-700">
+                &copy; 1996-2026 Warzone Games Inc. Todos os direitos reservados aos escombros.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script de Inicialização dos Ícones Lucide e Interações -->
+    <script>
+        // Inicializa os ícones Lucide
+        lucide.createIcons();
+
+        // Simulação interativa de download anos 90
+        function triggerDownload() {
+            const statusEl = document.getElementById('download-status');
+            statusEl.innerText = "Conectando ao servidor FTP (porta 21)...";
+            setTimeout(() => {
+                statusEl.innerText = "Baixando warzone_setup.exe [ 1.44 MB ] ...";
+            }, 1000);
+            setTimeout(() => {
+                statusEl.innerText = "Download concluído com sucesso! Insira o disquete 1.";
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
